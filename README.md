@@ -2,66 +2,148 @@
 
 I'm a **Junior Front-End Developer** from Azerbaijan, focused on building clean, responsive and user-friendly web interfaces.
 
-My current priority is strengthening my **HTML, CSS and JavaScript** fundamentals while expanding my practical experience with **React, TypeScript and modern frontend tooling**.
+My current priority is strengthening my **HTML, CSS and JavaScript** fundamentals while gaining practical experience with **React, TypeScript and modern frontend tooling** through real projects.
 
-I enjoy turning interface ideas into structured, responsive products and improving them through careful UI, accessibility and usability work.
+I enjoy turning interface ideas into structured web experiences and improving them through responsive design, reusable components, accessibility and careful UI/UX decisions.
 
-## What I'm Focused On
+## Skills
 
-| Area                   | Current Focus                                         |
-| ---------------------- | ----------------------------------------------------- |
-| Front-End Fundamentals | HTML5, CSS3, JavaScript                               |
-| Modern Front-End       | React, TypeScript                                     |
-| UI Development         | Responsive Design, reusable components, accessibility |
-| Tooling                | Vite, Git, GitHub, Vercel                             |
-| Current Goal           | Growing into a professional Front-End Developer       |
+### Core Front-End
 
-## Tech & Tools
+**HTML5** · **CSS3** · **JavaScript**
 
-**Core:** HTML5 · CSS3 · JavaScript
+### Modern Front-End
 
-**Project Experience:** React · TypeScript · Tailwind CSS · Vite · React Router
+**React** · **TypeScript** · **Tailwind CSS** · **React Router**
 
-**Tools:** Git · GitHub · Vercel · VS Code
+### Tools & Workflow
 
-## Featured Projects
+**Git** · **GitHub** · **Vite** · **Vercel** · **VS Code**
 
-### LangArt
+### UI Development
 
-**Responsive English Learning & Teaching Platform**
-
-A multi-page frontend platform with separate Learning and Teaching experiences under one shared user identity.
-
-Built with **React, TypeScript, Vite and Tailwind CSS**.
-
-The project includes responsive student and teacher dashboards, lessons, vocabulary practice, progress tracking, schedules, profile management, theme switching, local persistence and mobile navigation.
-
-[Live Demo](https://langart-beta.vercel.app/) · [Repository](https://github.com/allahverdi-dev/langart)
+**Responsive Design** · **Component-Based UI** · **Accessibility** · **Dark Mode** · **Mobile-First Interfaces**
 
 ---
 
-### CineScope
+## Featured Projects
 
-**Movie Discovery Web Experience**
+### LangArt — English Learning & Teaching Platform
 
-A frontend project focused on presenting movie content through a responsive, visually structured interface.
+A responsive multi-page frontend platform that combines **English learning and teaching experiences under one shared user account**.
 
-Built primarily with **HTML, CSS and JavaScript**.
+Learners can work through lessons, vocabulary practice, progress tracking, schedules and teacher discovery, while the Teaching experience provides tools for managing students, lessons, materials and assignments.
 
-[Repository](https://github.com/allahverdi-dev/cinescope)
+**Highlights**
 
-## Currently Learning
+* Student and Teacher dashboards
+* Unified Learning ↔ Teaching account experience
+* Shared user identity and profile information
+* Lesson and vocabulary practice interfaces
+* Learning progress tracking
+* Teacher discovery and profiles
+* Schedule management
+* Profile editing
+* Profile image upload, crop, zoom and removal
+* Light, Dark and System themes
+* Responsive desktop, tablet and mobile layouts
+* Mobile drawer and bottom navigation
+* Client-side form validation
+* Local browser persistence
+* Error and loading states
+* Nested SPA routing
+* Route-level lazy loading
 
-I'm currently going deeper into **HTML, CSS and JavaScript** rather than treating them only as tools for assembling interfaces. Alongside that foundation, I'm continuing to build practical experience with **React and TypeScript**.
+**Tech:** React · TypeScript · Vite · Tailwind CSS · React Router
 
-## A Little About Me
+[Live Demo](https://langart-beta.vercel.app/) · [Source Code](https://github.com/allahverdi-dev/langart)
 
-My academic background is in **English language and literature** and **foreign-language teaching methodology**. That background has strengthened skills such as communication, structured learning and attention to language — qualities I also bring into software development.
+---
 
-I'm especially interested in frontend work where **design, usability and technical implementation** come together.
+### CineScope — Movie Discovery Website
 
-## Let's Connect
+A responsive movie-focused frontend project built around structured content presentation, modern UI and interactive browsing.
 
-I'm open to **junior frontend opportunities**, internships and projects that can help me grow through real-world development experience.
+The project focuses on applying core frontend technologies to create a polished and responsive user experience.
 
-**GitHub:** [@allahverdi-dev](https://github.com/allahverdi-dev)
+**Tech:** HTML · CSS · JavaScript
+
+[Source Code](https://github.com/allahverdi-dev/cinescope)
+
+---
+
+## What I'm Currently Learning
+
+I'm currently going deeper into **HTML, CSS and JavaScript** rather than treating them only as tools for assembling interfaces.
+
+My focus is on understanding:
+
+* semantic HTML and accessibility
+* responsive CSS architecture
+* layouts with Flexbox and Grid
+* maintainable styling
+* JavaScript fundamentals and DOM manipulation
+* application state and browser APIs
+* reusable frontend components
+* React and TypeScript fundamentals
+
+My goal is to understand **why the code works**, not only how to make the final interface look good.
+
+---
+
+## How I Approach Front-End Development
+
+When working on a project, I pay attention to more than the desktop appearance.
+
+I try to consider:
+
+* responsive behavior across screen sizes
+* clear visual hierarchy
+* reusable components
+* predictable interaction states
+* keyboard accessibility
+* mobile touch targets
+* loading and error states
+* light and dark themes
+* readable and maintainable code
+* production deployment behavior
+
+I'm continuing to improve these skills with each project I build.
+
+---
+
+## Background
+
+My academic background is in **English Language and Literature** and **Foreign Language Teaching Methodology**.
+
+Alongside software development, I have experience with language learning and teaching methodology, which has strengthened skills such as:
+
+* communication
+* structured learning
+* attention to detail
+* research
+* problem solving
+* explaining complex ideas clearly
+
+I'm especially interested in frontend development because it combines **technology, design, usability and communication**.
+
+---
+
+## Current Goal
+
+I'm working toward my **first professional Front-End Developer opportunity**.
+
+I'm open to:
+
+* Junior Front-End Developer roles
+* Front-End internships
+* Entry-level web development opportunities
+* Collaborative projects where I can continue learning through real development work
+
+---
+
+## GitHub
+
+You can explore my projects here:
+
+[@allahverdi-dev](https://github.com/allahverdi-dev)
