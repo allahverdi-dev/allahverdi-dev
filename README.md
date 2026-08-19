@@ -2,36 +2,42 @@
 
 I'm a **Vibe Coder and AI-assisted builder** from Azerbaijan.
 
-I enjoy turning ideas into working digital products using tools like **ChatGPT, Google Stitch and Claude Code**.
+I enjoy turning ideas into working digital products using AI-assisted development tools while continuing to learn web development from the fundamentals.
 
-At the same time, I'm learning **HTML, CSS and JavaScript from the fundamentals** so I can better understand, review and improve the code behind the projects I build.
+My current focus is combining **rapid product building with AI** and a stronger understanding of **HTML, CSS, JavaScript, Git, and modern frontend workflows**.
+
+---
 
 ## 🚀 What I'm Doing
 
 - Building and shipping AI-assisted web projects
+- Creating digital products and frontend templates
 - Learning HTML, CSS and JavaScript in depth
 - Improving my Git and GitHub workflow
-- Learning how real web interfaces are structured and developed
-- Exploring modern frontend technologies through projects
+- Exploring React, TypeScript and modern frontend tooling
+- Turning project ideas into deployable products
+
+---
 
 ## 🛠️ My Workflow
 
 **Idea → UI Design → AI-assisted Development → Testing → Iteration → Deployment**
 
-### AI Tools
+### AI-assisted tools
 
 - ChatGPT
 - Claude Code
 - Google Stitch
+- Codex
 
-### Currently Learning
+### Currently learning
 
 - HTML5
 - CSS3
 - JavaScript
 - Git & GitHub
 
-### Used in AI-assisted Projects
+### Used in AI-assisted projects
 
 - React
 - TypeScript
@@ -39,26 +45,111 @@ At the same time, I'm learning **HTML, CSS and JavaScript from the fundamentals*
 - Vite
 - REST APIs
 
-## 🎬 Featured Projects
+---
+
+## 🌟 Featured Product
+
+### LangArt — React EdTech Dashboard & Learning Platform UI
+
+A polished frontend template for modern language-learning and EdTech products.
+
+LangArt includes separate experiences for students and teachers, with a complete responsive interface designed as a foundation for future production applications.
+
+### Included
+
+- Student dashboard
+- Teacher workspace
+- Lesson library
+- Lesson detail flows
+- Vocabulary practice
+- Progress tracking
+- Teacher discovery
+- Assignments
+- Materials
+- Scheduling interfaces
+- Authentication UI
+- Public marketing pages
+- Responsive layouts
+- Light and dark themes
+- Full source code
+- Buyer documentation
+
+### Tech stack
+
+**React · TypeScript · Vite · Tailwind CSS**
+
+> LangArt is a frontend template. It does not include a production backend, real authentication, database, payment processing, or server-side infrastructure.
+
+🌐 **Live Demo:**  
+https://langart-beta.vercel.app/
+
+🛒 **Available on Gumroad:**  
+https://verdihesenov.gumroad.com/l/langart-edtech
+
+---
+
+## 🎬 Other Projects
 
 ### CineScope
 
-A cinematic movie discovery web app powered by the TMDB API.
+A cinematic movie discovery web application powered by the TMDB API.
 
-Built with HTML, CSS and JavaScript using an AI-assisted workflow.
+Built with **HTML, CSS and JavaScript** through an AI-assisted development workflow.
 
-### LangArt
+The project includes movie discovery, search, details, trending content and watchlist functionality.
 
-An English learning and teaching platform exploring a larger React-based frontend experience.
+---
 
-Built as an AI-assisted project with React, TypeScript, Vite and Tailwind CSS.
+## 🧠 How I Approach AI-assisted Development
+
+I use AI as a development tool rather than pretending that every generated line of code represents knowledge I already have.
+
+My workflow focuses on:
+
+- Defining the product idea
+- Planning the user experience
+- Designing interfaces
+- Giving structured instructions to coding agents
+- Testing generated implementations
+- Debugging issues
+- Iterating on the product
+- Deploying finished projects
+
+At the same time, I continue studying the underlying web technologies so I can better understand, review and improve the code being produced.
+
+---
 
 ## 🌱 Current Focus
 
-Right now, my main focus is not pretending to know every technology used in my projects.
+Right now, my priority is building a strong foundation in:
 
-I'm working on understanding the fundamentals behind them — especially HTML, CSS and JavaScript — while continuing to experiment with AI-assisted product building.
+**HTML → CSS → JavaScript → Git → Frontend fundamentals**
 
-## 🎯 Goal
+while continuing to experiment with AI-assisted product development.
 
-I'm interested in opportunities involving **AI-assisted development, vibe coding, rapid prototyping and web product building**, while continuing to grow my traditional frontend development skills.
+I'm especially interested in learning how real interfaces are structured, how responsive layouts work, how JavaScript applications behave, and how production projects are organized.
+
+---
+
+## 🎯 Goals
+
+I'm working toward opportunities involving:
+
+- AI-assisted development
+- Vibe coding
+- Rapid prototyping
+- Web product building
+- UI implementation
+- Digital product creation
+
+while continuing to develop my traditional frontend skills.
+
+---
+
+## 📌 Philosophy
+
+> Build things. Test them. Learn why they work. Improve the next one.
+
+I don't want to present myself as something I'm not.
+
+I'm still learning — but I'm also shipping.
