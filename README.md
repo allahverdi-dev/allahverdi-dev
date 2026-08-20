@@ -204,15 +204,6 @@ https://github.com/allahverdi-dev/task-manager
 
 ---
 
-## Weather Dashboard
-
-A weather dashboard project from an earlier stage of my learning journey.
-
-🔗 **Repository:**  
-https://github.com/allahverdi-dev/weather-dashboard
-
----
-
 # 🧠 How I Approach AI-assisted Development
 
 I use AI as a development tool rather than presenting generated code as knowledge I already have.
