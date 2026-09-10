@@ -1,305 +1,119 @@
-# Hi, I'm Allahverdi 👋
+# Allahverdi Hasanov
 
-I'm a **Vibe Coder and AI-assisted builder** from Azerbaijan.
+**Frontend Developer & AI-Assisted Product Builder**
 
-I turn ideas into working digital products with tools like **ChatGPT, Claude Code, Google Stitch, and Codex** while continuing to learn web development from the fundamentals.
+I build responsive, product-focused web experiences with **JavaScript, TypeScript, React, Vite, browser APIs, testing, and modern frontend workflows**.
 
-My current focus is combining **AI-assisted product building** with a stronger understanding of **HTML, CSS, JavaScript, Git, and modern frontend workflows**.
+My work ranges from learning platforms and local-first applications to enterprise-style dashboards and developer tooling. I use AI-assisted development tools as part of the workflow, while taking responsibility for product direction, UX decisions, review, testing, debugging, iteration, and shipping.
 
----
+**Based in Azerbaijan · Open to remote frontend opportunities, freelance work, and product collaborations**
 
-## 🚀 What I'm Doing
-
-- Building and shipping AI-assisted web products
-- Designing product flows and interfaces with AI-assisted tools
-- Learning HTML, CSS, and JavaScript in depth
-- Improving my Git and GitHub workflow
-- Testing, debugging, and iterating on generated implementations
-- Turning ideas into deployable products
+[Portfolio](https://allahverdi-dev.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/allahverdi-hasanov/) · [Instagram](https://www.instagram.com/allahverdi.dev/)
 
 ---
 
-## 🛠️ My Workflow
+## Selected Work
 
-**Idea → Product Direction → UI Design → AI-assisted Development → Testing → Iteration → Deployment**
+### MOVANE — Supply Chain Control Tower
 
-### AI-assisted tools
+Enterprise-style supply chain operations frontend covering shipments, suppliers, inventory, warehouses, exceptions, risk, route intelligence, cold-chain monitoring, public tracking, and disruption simulation.
 
-- ChatGPT
-- Claude Code
-- Google Stitch
-- Codex
+**Highlights:** 47 routes · 154 automated tests · Scenario Lab · responsive product shell · backend-ready architecture
 
-### Currently learning
+**Stack:** React · TypeScript · Vite · TanStack · MapLibre · IndexedDB · Vitest · Playwright
 
-- HTML5
-- CSS3
-- JavaScript
-- Git & GitHub
-
-### Used in AI-assisted projects
-
-- React
-- TypeScript
-- Tailwind CSS
-- Vite
-- REST APIs
+[Live Demo](https://movane.vercel.app)
 
 ---
 
-# 🌟 Featured Projects
+### JSPath — JavaScript Learning Platform
 
-## 1. LangArt — EdTech Dashboard & Learning Platform UI
+A comprehensive JavaScript learning product combining structured lessons, executable examples, exercises, quizzes, coding challenges, projects, interview preparation, reference content, progress systems, and an in-browser coding environment.
 
-A polished frontend product for modern language-learning and EdTech experiences.
+**Highlights:** 214 lessons · 810 exercises · 171 challenges · 31 projects · automated content verification · CI quality gates
 
-LangArt includes separate student and teacher experiences with responsive layouts, learning flows, dashboards, lesson interfaces, progress tracking, scheduling, authentication UI, and public marketing pages.
+**Stack:** React · JavaScript · Vite · Tailwind CSS · Monaco Editor · Vitest · GitHub Actions
 
-**Tech used in the AI-assisted build:**
-
-`React` · `TypeScript` · `Vite` · `Tailwind CSS`
-
-🌐 **Live Demo:**  
-https://langart-beta.vercel.app/
-
-🛒 **Available on Gumroad:**  
-https://verdihesenov.gumroad.com/l/langart-edtech
-
-> LangArt is a frontend template. It does not include a production backend, real authentication, database, payment processing, or server-side infrastructure.
+[Live Product](https://jspath.vercel.app)
 
 ---
 
-## 2. CineScope — Movie Discovery Web App
+### ZEVQORA — AI Agent Operations Frontend
 
-A cinematic movie discovery experience powered by the TMDB API.
+A production-style frontend concept for agent observability, execution traces, evaluations, human approvals, policies, incidents, experiments, and fleet analytics.
 
-The project includes:
+The current release uses deterministic simulated data and does not present demo telemetry as real infrastructure data.
 
-- Movie discovery
-- Search
-- Movie detail pages
-- Trending content
-- Watchlist functionality
-- Responsive layouts
-- API-driven content
+**Highlights:** 158 automated tests · repository/service boundaries · simulator engine · responsive developer-tool UI
 
-Built with **HTML, CSS, and JavaScript** through an AI-assisted development workflow.
+**Stack:** React · TypeScript · Vite · React Router · Vitest · Testing Library
 
-🔗 **Repository:**  
-https://github.com/allahverdi-dev/cinescope
+[Live Demo](https://zevqora-zeta.vercel.app/) · [Product](https://verdihesenov.gumroad.com/l/zevqora)
 
 ---
 
-## 3. Finora — Local-first Personal Finance Dashboard
+### LangArt — English Learning Platform
 
-A privacy-first personal finance product for understanding where money goes and planning what comes next.
+Responsive EdTech product with student and teacher experiences, lessons, progress tracking, assignments, scheduling, dashboards, account flows, and commercial-template documentation.
 
-Finora goes beyond a basic expense tracker and includes:
+**Stack:** React · TypeScript · Vite · Tailwind CSS · GitHub Actions
 
-- Transaction creation, editing, deletion, filtering, and search
-- Monthly income and expense tracking
-- Category budgets
-- Recurring bills and subscriptions
-- Recurring income
-- Upcoming payments
-- Savings goals
-- Financial analytics
-- SVG charts
-- JSON backup import/export
-- CSV transaction import/export
-- Multi-currency formatting
-- Local-first browser storage
-- IndexedDB with fallback handling
-- First-run local profile setup
-- Personalized dashboard greeting
-- Light, dark, and system themes
-- Responsive desktop, tablet, and mobile experiences
-- Accessibility-focused interaction patterns
-- Data validation and schema migrations
-- **228 passing automated tests**
-
-Finora has:
-
-- No backend
-- No account server
-- No cloud database
-- No analytics or telemetry
-- No banking integration
-
-Financial data stays inside the user's browser.
-
-**Built with:**
-
-`HTML` · `CSS` · `Vanilla JavaScript` · `ES Modules` · `IndexedDB`
-
-🌐 **Live Demo:**  
-https://allahverdi-dev.github.io/finora/
-
-🔗 **Repository:**  
-https://github.com/allahverdi-dev/finora
+[Live Demo](https://langart-beta.vercel.app/) · [Product](https://verdihesenov.gumroad.com/l/langart-edtech-starter-kit)
 
 ---
 
-## 4. Nota Workspace — Local-first Notes & Knowledge App
+### Finora — Local-First Personal Finance Dashboard
 
-A private, local-first workspace for notes, ideas, tasks, and personal knowledge.
+Privacy-first finance workspace with transactions, budgets, recurring payments, savings goals, analytics, import/export, schema migrations, and resilient browser persistence.
 
-Nota was designed as a more serious productivity product rather than a simple notes tutorial project.
+**Stack:** HTML · CSS · Vanilla JavaScript · ES Modules · IndexedDB · SVG
 
-Features include:
-
-- Rich note editing
-- Folders and spaces
-- Tags
-- Favorites
-- Pinning
-- Archive
-- Trash
-- Search
-- Filtering
-- Sorting
-- Command palette
-- Keyboard shortcuts
-- Grid and list views
-- JSON import/export
-- IndexedDB persistence
-- localStorage fallback
-- Light, dark, and system themes
-- Desktop three-pane workspace
-- Tablet navigation adaptation
-- Dedicated mobile experience
-- Accessibility-focused dialogs and keyboard behaviour
-- Safe HTML sanitization boundary
-- **59 passing automated browser checks**
-
-**Built with:**
-
-`HTML` · `CSS` · `Vanilla JavaScript` · `ES Modules` · `IndexedDB`
-
-🌐 **Live Demo:**  
-https://allahverdi-dev.github.io/nota-workspace/
-
-🔗 **Repository:**  
-https://github.com/allahverdi-dev/nota-workspace
+[Live Demo](https://allahverdi-dev.github.io/finora/) · [Repository](https://github.com/allahverdi-dev/finora)
 
 ---
 
-# 🧩 More Projects
+## Engineering Focus
 
-## GitHub Profile Finder
-
-A focused GitHub profile search interface built as part of my JavaScript learning and AI-assisted development workflow.
-
-🔗 **Repository:**  
-https://github.com/allahverdi-dev/github-profile-finder
-
----
-
-## Task Manager
-
-A task-management project representing an earlier stage of my HTML, CSS, and JavaScript learning progression.
-
-🔗 **Repository:**  
-https://github.com/allahverdi-dev/task-manager
+- Responsive and accessible frontend implementation
+- Product UI architecture and state design
+- React and TypeScript applications
+- Vanilla JavaScript and browser APIs
+- Local-first persistence with IndexedDB
+- Automated testing with Vitest, Testing Library, and Playwright
+- Git, GitHub, pull-request workflows, CI, and releases
+- Performance-aware and maintainable UI implementation
+- Backend-ready frontend boundaries and service contracts
 
 ---
 
-# 🧠 How I Approach AI-assisted Development
+## Tools & Technologies
 
-I use AI as a development tool rather than presenting generated code as knowledge I already have.
+**Frontend:** JavaScript · TypeScript · React · HTML5 · CSS3 · Tailwind CSS · Vite
 
-My role in these projects includes:
+**Testing:** Vitest · Testing Library · Playwright
 
-- Choosing the product idea
-- Defining the product direction
-- Deciding features and requirements
-- Planning the user experience
-- Designing and reviewing interfaces
-- Writing structured prompts for coding agents
-- Reviewing generated implementations
-- Testing functionality
-- Finding bugs
-- Directing fixes
-- Reviewing responsive behaviour
-- Iterating on visual quality
-- Managing Git and GitHub workflows
-- Deploying finished projects
+**Data & Browser:** IndexedDB · localStorage · REST APIs
 
-I also try to understand why generated solutions work instead of only accepting the final output.
+**Workflow:** Git · GitHub · GitHub Actions · Vercel · GitHub Pages
 
-At the same time, I continue learning the underlying technologies so I can increasingly understand, review, debug, and improve the code being produced.
+**AI-assisted tools:** ChatGPT · Claude Code · Codex · Google Stitch
 
 ---
 
-# 🌱 Current Focus
+## How I Work
 
-My current priority is building a strong foundation in:
+**Define → Design → Build → Review → Test → Debug → Iterate → Ship**
 
-**HTML → CSS → JavaScript → Git → Frontend fundamentals**
+AI-assisted tools are part of my development workflow, not a substitute for accountability. I define product requirements, make UX and feature decisions, review implementations, test behaviour, investigate defects, direct fixes, verify responsive behaviour, and manage deployment and repository workflows.
 
-I'm especially focused on understanding:
-
-- Semantic HTML
-- Modern CSS
-- Flexbox
-- CSS Grid
-- Responsive design
-- JavaScript fundamentals
-- DOM manipulation
-- Application state
-- Browser APIs
-- Git workflows
-- Code organization
-- Debugging
-- Accessibility
-- How production-style projects are structured
-
-At the same time, I continue building AI-assisted products to practice product thinking, testing, iteration, and shipping.
+I am continuing to deepen my frontend fundamentals while shipping increasingly complex products and turning that learning into practical engineering work.
 
 ---
 
-# 🎯 What I'm Working Toward
+## Current Direction
 
-I'm interested in opportunities involving:
+I am focused on growing as a frontend developer through real product work, with particular emphasis on **JavaScript, TypeScript, React, application architecture, testing, accessibility, and production workflows**.
 
-- Vibe coding
-- AI-assisted development
-- Rapid prototyping
-- Web product building
-- UI implementation
-- AI-assisted product workflows
-- Digital product creation
+I am interested in **remote frontend roles, freelance web projects, product UI work, and AI-assisted development workflows**.
 
-while continuing to develop my traditional frontend skills.
-
----
-
-# 🔎 My Positioning
-
-I don't describe myself as an experienced traditional frontend developer.
-
-I'm currently learning HTML, CSS, JavaScript, Git, and frontend fundamentals.
-
-The projects on this profile were built through AI-assisted workflows using tools such as ChatGPT, Claude Code, Google Stitch, and Codex.
-
-I believe being transparent about that is more valuable than pretending otherwise.
-
-What I want to demonstrate is my ability to:
-
-- Turn an idea into a defined product
-- Make product and UX decisions
-- Direct AI development tools
-- Review implementations
-- Test products
-- Find problems
-- Iterate toward better results
-- Ship working software
-- Keep learning the technologies underneath the tools
-
----
-
-# 📌 Philosophy
-
-> Build things. Test them. Learn why they work. Improve the next one.
-
-I'm still learning — but I'm also shipping.
+> Build useful products. Test them properly. Understand the system. Improve the next one.
